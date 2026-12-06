@@ -1,0 +1,6 @@
+﻿runtime/
+data/
+__pycache__/
+*.bak*
+install.json
+*.log
